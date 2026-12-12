@@ -115,6 +115,7 @@ A professional digital portfolio showcasing my technical skills, professional ex
 - Software Development
 - IT Infrastructure
 - Emerging Technologies
+- Data Governance
 
 ---
 
