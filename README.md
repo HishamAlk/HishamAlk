@@ -108,6 +108,8 @@ A team-developed graduation project combining real-time network monitoring, perf
 
 [![Interactive Demo](https://img.shields.io/badge/Interactive-Demo-7C3AED?style=for-the-badge&logo=rocket&logoColor=white)](https://hishamalk.github.io/NMPAS-Website/demo/)
 
+[![Source Code](https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HishamAlk/NMPAS)
+
 ### Personal Portfolio
 
 A professional digital portfolio showcasing my technical skills, professional experience, certifications, and projects.
