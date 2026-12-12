@@ -104,7 +104,9 @@ A team-developed graduation project combining real-time network monitoring, perf
 - Contextual virtual assistant — Pingy
 - Multiple interface themes
 
-**Project repository:** Coming soon.
+[![Project Website](https://img.shields.io/badge/Project-Website-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hishamalk.github.io/NMPAS-Website/)
+
+[![Interactive Demo](https://img.shields.io/badge/Interactive-Demo-7C3AED?style=for-the-badge&logo=rocket&logoColor=white)](https://hishamalk.github.io/NMPAS-Website/demo/)
 
 ### Personal Portfolio
 
