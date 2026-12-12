@@ -23,15 +23,23 @@ I am passionate about continuous learning, solving real-world technical challeng
 
 ---
 
+
 ## 🏅 Professional Certifications
 
+### Cisco Certified Network Associate (CCNA)
+
 ![CCNA](https://img.shields.io/badge/Cisco-CCNA-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+
+[![Verify CCNA](https://img.shields.io/badge/Verify-Credential-049FD9?style=for-the-badge&logo=checkmarx&logoColor=white)](https://cp.certmetrics.com/cisco/en/public/verify/credential/d609deafa8154f4494d8a14da50dd861)
+
+### Juniper Networks Certified Associate (JNCIA-Junos)
+
 ![JNCIA](https://img.shields.io/badge/Juniper-JNCIA--Junos-84B135?style=for-the-badge)
 
-- Cisco Certified Network Associate (CCNA)
-- Juniper Networks Certified Associate (JNCIA-Junos)
+[![Verify JNCIA](https://img.shields.io/badge/Verify-Credential-84B135?style=for-the-badge&logo=checkmarx&logoColor=white)](https://cp.certmetrics.com/juniper/en/public/verify/credential/2b64551fa66745d6a5de6eb634a41a7b)
 
 ---
+
 
 ## 🛠️ Technical Skills & Tools
 
