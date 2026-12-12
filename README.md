@@ -1,16 +1,129 @@
-## Hi there 👋
 
-<!--
-**HishamAlk/HishamAlk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi there, I'm Hisham Alkathiri 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Applied Computer Science | Technology & Innovation</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Networking • Cybersecurity • Data Analytics • Software Development
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+I am an Applied Computer Science student with hands-on experience in enterprise networking, infrastructure, network security, and technology solutions.
+
+I am passionate about continuous learning, solving real-world technical challenges, and exploring different domains of computer science.
+
+- 📍 Based in Riyadh, Saudi Arabia
+- 💼 Network Delivery Intern at Diriyah
+- 🎓 Applied Computer Science
+- 🌱 Continuously learning and developing my technical skills
+- 🚀 Open to opportunities across multiple technology domains
+
+---
+
+## 🏅 Professional Certifications
+
+![CCNA](https://img.shields.io/badge/Cisco-CCNA-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![JNCIA](https://img.shields.io/badge/Juniper-JNCIA--Junos-84B135?style=for-the-badge)
+
+- Cisco Certified Network Associate (CCNA)
+- Juniper Networks Certified Associate (JNCIA-Junos)
+
+---
+
+## 🛠️ Technical Skills & Tools
+
+### Programming & Development
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Networking & Infrastructure
+
+![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![Juniper](https://img.shields.io/badge/Juniper_Networks-84B135?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Mist](https://img.shields.io/badge/Juniper_Mist_AI-0099CC?style=for-the-badge)
+![Ekahau](https://img.shields.io/badge/Ekahau-563D7C?style=for-the-badge)
+
+### Network Security
+
+![Palo Alto](https://img.shields.io/badge/Palo_Alto_Networks-F04E23?style=for-the-badge)
+![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
+
+### Data Analytics & Machine Learning
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+---
+
+## 💼 Professional Experience
+
+### Network Delivery Intern — Diriyah
+
+Hands-on experience in:
+
+- Enterprise network infrastructure
+- Network deployment and configuration
+- Data center migration
+- Wireless network surveys and performance analysis
+- Network security and firewall configuration
+- Network troubleshooting
+- Technical documentation
+
+---
+
+## 🚀 Featured Projects
+
+### NMPAS — Network Monitoring and Performance Analysis System
+
+A team-developed graduation project combining real-time network monitoring, performance analysis, machine learning, and interactive dashboards.
+
+**Key features:**
+
+- Real-time network performance monitoring
+- Machine learning-based classification
+- Alert and incident management
+- Interactive performance dashboards
+- Progressive Web App (PWA)
+- Responsive mobile interface
+- Contextual virtual assistant — Pingy
+- Multiple interface themes
+
+**Project repository:** Coming soon.
+
+### Personal Portfolio
+
+A professional digital portfolio showcasing my technical skills, professional experience, certifications, and projects.
+
+**Status:** Planned.
+
+---
+
+## 🎯 Areas of Interest
+
+- Network Engineering
+- Cybersecurity
+- Data Analytics
+- Machine Learning & Artificial Intelligence
+- Software Development
+- IT Infrastructure
+- Emerging Technologies
+
+---
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hishamalkathiri/)
+
+---
+
+<p align="center">
+  Explore. Learn. Build. Innovate.
+</p>
