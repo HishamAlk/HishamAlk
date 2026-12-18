@@ -1,34 +1,151 @@
-# Hisham Mousa Alkathiri
+<h1 align="center">Hi there, I'm Hisham Alkathiri 👋</h1>
 
-**Applied Computer Science · King Saud University · Riyadh, Saudi Arabia**
+<h3 align="center">Applied Computer Science | Technology & Innovation</h3>
 
-[**Explore my portfolio ↗**](https://hishamalk.github.io/) &nbsp; · &nbsp; [View my CV](https://hishamalk.github.io/assets/Hisham_Alkathiri_CV.pdf) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/hishamalkathiri/) &nbsp; · &nbsp; [Email](mailto:hishamalkathiri1@gmail.com)
+<p align="center">
+  Networking • Cybersecurity • Data Analytics • Software Development
+</p>
 
-I like figuring out why systems slow down and building tools that help people see what changed. At Diriyah Company, that meant testing Wi-Fi at four entrances to find out why ticket scanners struggled to connect. For my capstone, it meant turning network measurements into charts and alerts.
+<p align="center">
+  <a href="https://hishamalk.github.io/"><strong>Explore my portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://hishamalk.github.io/assets/Hisham_Alkathiri_CV.pdf">View my CV</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/hishamalkathiri/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:hishamalkathiri1@gmail.com">Email</a>
+</p>
 
-## Featured work
+---
 
-### [Personal portfolio](https://hishamalk.github.io/) · English & العربية
+## 👨‍💻 About Me
 
-[![Open my portfolio and meet NEXO, the interactive WebGL guide](https://hishamalk.github.io/assets/share.jpg)](https://hishamalk.github.io/)
+I am an Applied Computer Science student with hands-on experience in enterprise networking, infrastructure, network security, and technology solutions.
 
-I built a bilingual site with HTML, CSS and JavaScript. Switch to Arabic to see the layout mirror, or ask NEXO “وش تخصص هشام؟” to jump to my education. The WebGL guide matches questions to prepared answers in your browser.
+I am passionate about continuous learning, solving real-world technical challenges, and exploring different domains of computer science.
 
-[Explore my experience](https://hishamalk.github.io/#field) · [Recruiter overview](https://hishamalk.github.io/#profile) · [Source code](https://github.com/HishamAlk/HishamAlk.github.io)
+- 📍 Based in Riyadh, Saudi Arabia
+- 💼 Network Delivery Intern at Diriyah Company
+- 🎓 Applied Computer Science at King Saud University
+- 🌱 Continuously learning and developing my technical skills
+- 🚀 Open to opportunities across multiple technology domains
 
-### [NMPAS](https://hishamalk.github.io/NMPAS-Website/) · Team capstone
+---
 
-Our **Network Monitoring and Performance Analysis System** checks connectivity every 10 seconds and tracks latency and packet loss. I co-developed the Python and SQLite application, evaluated machine learning models for classifying network conditions, and prepared the public demo.
+## 🏅 Professional Certifications
 
-[Try the simulated dashboard](https://hishamalk.github.io/NMPAS-Website/demo/) · [Explore the project](https://hishamalk.github.io/NMPAS-Website/) · [Source code](https://github.com/HishamAlk/NMPAS)
+### Cisco Certified Network Associate (CCNA)
 
-## Network delivery at Diriyah Company
+![CCNA](https://img.shields.io/badge/Cisco-CCNA-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
 
-During my internship, I surveyed five buildings with Ekahau and produced Wi-Fi coverage maps. I also configured an edge switch for a 1 Gbps connection and documented equipment locations before and after a data center migration.
+[![Verify CCNA](https://img.shields.io/badge/Verify-Credential-049FD9?style=for-the-badge&logo=checkmarx&logoColor=white)](https://cp.certmetrics.com/cisco/en/public/verify/credential/d609deafa8154f4494d8a14da50dd861)
 
-## Credentials
+### Juniper Networks Certified Associate (JNCIA-Junos)
 
-- **Cisco Certified Network Associate (CCNA)** · [Verify with Cisco](https://cp.certmetrics.com/cisco/en/public/verify/credential/d609deafa8154f4494d8a14da50dd861)
-- **Juniper Networks Certified Associate, Junos (JNCIA-Junos)** · [Verify with Juniper](https://cp.certmetrics.com/juniper/en/public/verify/credential/2b64551fa66745d6a5de6eb634a41a7b)
+![JNCIA](https://img.shields.io/badge/Juniper-JNCIA--Junos-84B135?style=for-the-badge)
 
-I’m based in Riyadh and open to early-career roles in networking, infrastructure, cybersecurity, data analytics and software development.
+[![Verify JNCIA](https://img.shields.io/badge/Verify-Credential-84B135?style=for-the-badge&logo=checkmarx&logoColor=white)](https://cp.certmetrics.com/juniper/en/public/verify/credential/2b64551fa66745d6a5de6eb634a41a7b)
+
+---
+
+## 🛠️ Technical Skills & Tools
+
+### Programming & Development
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Networking & Infrastructure
+
+![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![Juniper](https://img.shields.io/badge/Juniper_Networks-84B135?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Mist](https://img.shields.io/badge/Juniper_Mist_AI-0099CC?style=for-the-badge)
+![Ekahau](https://img.shields.io/badge/Ekahau-563D7C?style=for-the-badge)
+
+### Network Security
+
+![Palo Alto](https://img.shields.io/badge/Palo_Alto_Networks-F04E23?style=for-the-badge)
+![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
+
+### Data Analytics & Machine Learning
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+---
+
+## 💼 Professional Experience
+
+### Network Delivery Intern — Diriyah Company
+
+Hands-on experience in:
+
+- Enterprise network infrastructure
+- Network deployment and configuration
+- Data center migration
+- Wireless network surveys and performance analysis
+- Network security and firewall configuration
+- Network troubleshooting
+- Technical documentation
+
+---
+
+## 🚀 Featured Projects
+
+### Personal Portfolio
+
+[![Portfolio live](https://img.shields.io/badge/Portfolio-Live-22C55E?style=for-the-badge)](https://hishamalk.github.io/)
+
+[![Hisham Mousa Alkathiri — Open my bilingual portfolio](https://hishamalk.github.io/assets/share.jpg)](https://hishamalk.github.io/)
+
+I built my portfolio in English and Arabic with HTML, CSS, JavaScript and WebGL. Explore my projects, field experience and certifications, or ask NEXO, my interactive guide, **“وش تخصص هشام؟”**
+
+[![Visit Portfolio](https://img.shields.io/badge/Visit-Portfolio-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hishamalk.github.io/)
+[![Source Code](https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HishamAlk/HishamAlk.github.io)
+
+### NMPAS — Network Monitoring and Performance Analysis System
+
+A team-developed graduation project combining real-time network monitoring, performance analysis, machine learning, and interactive dashboards.
+
+**Key features:**
+
+- Real-time network performance monitoring
+- Machine learning-based classification
+- Alert and incident management
+- Interactive performance dashboards
+- Progressive Web App (PWA)
+- Responsive mobile interface
+- Contextual virtual assistant — Pingy
+- Multiple interface themes
+
+[![Project Website](https://img.shields.io/badge/Project-Website-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hishamalk.github.io/NMPAS-Website/)
+
+[![Interactive Demo](https://img.shields.io/badge/Interactive-Demo-7C3AED?style=for-the-badge&logo=rocket&logoColor=white)](https://hishamalk.github.io/NMPAS-Website/demo/)
+
+[![Source Code](https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HishamAlk/NMPAS)
+
+---
+
+## 🎯 Areas of Interest
+
+- Network Engineering
+- Cybersecurity
+- Data Analytics
+- Machine Learning & Artificial Intelligence
+- Software Development
+- IT Infrastructure
+- Emerging Technologies
+- Data Governance
+
+---
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hishamalkathiri/)
+
+---
+
+<p align="center">
+  Explore. Learn. Build. Innovate.
+</p>
