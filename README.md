@@ -22,7 +22,7 @@ I am an Applied Computer Science student with hands-on experience in enterprise 
 I am passionate about continuous learning, solving real-world technical challenges, and exploring different domains of computer science.
 
 - 📍 Based in Riyadh, Saudi Arabia
-- 💼 Network Delivery Intern at Diriyah Company
+- 💼 Completed a six-month Network Delivery internship at Diriyah Company
 - 🎓 Applied Computer Science at King Saud University
 - 🌱 Continuously learning and developing my technical skills
 - 🚀 Open to opportunities across multiple technology domains
@@ -77,17 +77,12 @@ I am passionate about continuous learning, solving real-world technical challeng
 
 ## 💼 Professional Experience
 
-### Network Delivery Intern — Diriyah Company
+### Network Delivery Intern — Diriyah Company · Jun – Dec 2026
 
-Hands-on experience in:
-
-- Enterprise network infrastructure
-- Network deployment and configuration
-- Data center migration
-- Wireless network surveys and performance analysis
-- Network security and firewall configuration
-- Network troubleshooting
-- Technical documentation
+- Surveyed Wi-Fi across five buildings with Ekahau and created coverage heatmaps.
+- Configured a 1 Gbps edge switch and prepared VLANs for ISP connections.
+- Supported a Juniper Mist EVPN deployment and helped troubleshoot firewall access.
+- Mapped equipment locations in Excel and helped relocate devices during a data center migration.
 
 ---
 
