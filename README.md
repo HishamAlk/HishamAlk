@@ -17,13 +17,13 @@
 
 ## 👨‍💻 About Me
 
-I am an Applied Computer Science student with hands-on experience in enterprise networking, infrastructure, network security, and technology solutions.
+I completed all requirements for my bachelor’s degree in Applied Computer Science at King Saud University. My work combines enterprise networking, software development and data analysis.
 
 I am passionate about continuous learning, solving real-world technical challenges, and exploring different domains of computer science.
 
 - 📍 Based in Riyadh, Saudi Arabia
 - 💼 Completed a six-month Network Delivery internship at Diriyah Company
-- 🎓 Applied Computer Science at King Saud University
+- 🎓 Applied Computer Science at King Saud University · **GPA 4.01/5.00**
 - 🌱 Continuously learning and developing my technical skills
 - 🚀 Open to opportunities across multiple technology domains
 
