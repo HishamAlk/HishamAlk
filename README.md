@@ -132,6 +132,7 @@ A team-developed graduation project combining real-time network monitoring, perf
 - IT Infrastructure
 - Emerging Technologies
 - Data Governance
+- AI Governance
 
 ---
 
